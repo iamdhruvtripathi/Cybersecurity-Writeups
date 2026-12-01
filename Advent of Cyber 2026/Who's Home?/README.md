@@ -4,13 +4,22 @@
 
 # 🏠 Who's Home?
 
-| **Information** | **Details** |
-|---|---|
-| Room | Who's Home? |
-| Platform | TryHackMe |
-| Event | Advent of Cyber 2026 |
-| Difficulty | 🟢 Easy |
-| Challenge Day | Day 1 |
+| **Room Name** | Who's Home? |
+| ----------------------------- | ----------------------------------------------------- |
+| **Platform** | TryHackMe |
+| **Event** | Advent of Cyber 2026 |
+| **Challenge Day** | Day 1 |
+| **Difficulty** | 🟢 Easy |
+
+## Room Information
+
+```
+Type: Advent of Cyber 2026
+Difficulty: Easy
+
+Description:
+McSkidy isn't alone in Wareville. Can she find out who's home by assessing user accounts?
+```
 
 ## Introduction
 
