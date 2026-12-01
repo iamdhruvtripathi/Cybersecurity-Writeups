@@ -33,3 +33,8 @@ One that means the town harm, and McSkidy is the only one able to stand in their
 
 ## Solution
 
+### What tells hardware what to do?
+
+- The OS sits between the user and the hardware. Every time you open an app or save a file, you're asking the OS, and the OS makes it happen. Common OS's include Windows, macOS and Linux
+
+- Answer: `Operating System`
