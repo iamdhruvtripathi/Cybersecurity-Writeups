@@ -38,3 +38,21 @@ One that means the town harm, and McSkidy is the only one able to stand in their
 - The OS sits between the user and the hardware. Every time you open an app or save a file, you're asking the OS, and the OS makes it happen. Common OS's include Windows, macOS and Linux
 
 - Answer: `Operating System`
+
+### Which group gives an account full control of a Windows machine?
+
+- Administrator accounts can install software, change settings, create, change, or disable other accounts. This gives them full control of a Windows machine
+
+- Answer: `Administrators`
+
+### Which tool shows a record of events on a Windows machine?
+
+- Event Viewer records important events as they happen, each with an Event ID
+
+- Answer: `Event Viewer`
+
+### What Event ID shows a successful login?
+
+- Event ID `4624` shows that an account successfully logged in
+
+- Answer: `4624`
