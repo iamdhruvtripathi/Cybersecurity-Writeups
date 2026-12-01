@@ -143,7 +143,7 @@ One that means the town harm, and McSkidy is the only one able to stand in their
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/928eb90d-0719-4a03-a556-0ab2d6725934" />
 </p>
 
-- Below, we receive the flag completing the challenge and getting rid of the imposter
+- Below, we receive the flag completing the challenge and locking out the imposter
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/8f5e625d-d119-4a57-8167-d222f23cf412" />
