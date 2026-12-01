@@ -129,7 +129,7 @@ One that means the town harm, and McSkidy is the only one able to stand in their
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/6f7136c7-78f3-492f-8321-ad8d30cf9fdc" />
 </p>
 
-- The account betti_user was created late at night (`23:47:36`) using the built-in Administrator account which Vihari's Notice Board note explicitly warned is for emergencies only and nobody should be using, has no alibi in Mail or on the Notice Board, and logged in remotely at `03:12:47`
+- The account `betti_user` was created late at night (`23:47:36`) using the built-in Administrator account which Vihari's Notice Board note explicitly warned is for emergencies only and nobody should be using, has no alibi in Mail or on the Notice Board, and logged in remotely
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/cf95f7ef-7874-4f1c-9465-1c093374b3cc" />
