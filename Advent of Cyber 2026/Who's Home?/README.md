@@ -27,10 +27,6 @@ McSkidy isn't alone in Wareville. Can she find out who's home by assessing user 
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b4417308-e252-4dab-869c-c1d2d31d2078" />
 </p>
 
-McSkidy isn't alone in Wareville. Can she find out who's home by assessing user accounts? The challenge focuses on investigating user accounts to uncover who's lurking within Wareville's systems and identifying who is still home.
-
-## Scenario
-
 McSkidy stops and takes a deep breath. She has managed to regain access to her SOC (Security Operations Centre), but it seems her worries were true... she's HOME ALONE! With everyone gone, she would expect the cyberspace across Wareville to be silent, but that's not quite the case. From her SOC she has detected signs that she's not quite alone here. This could mean either one of her townspeople also did not fall for the suspicious holiday offer, or... we have an unwanted guest in Wareville. 
 
 One that means the town harm, and McSkidy is the only one able to stand in their way. Time to get your detective hat on, or a Santa hat if you wish; it is Christmas after all. Whatever you're sporting on your head, it's time to put it to use and figure out who's active by assessing User Accounts. However, before we discuss user accounts we must first understand operating systems.
