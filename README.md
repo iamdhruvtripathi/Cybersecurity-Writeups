@@ -191,7 +191,8 @@ Everyone in Wareville got the same email: a fully paid December off. They all to
 
 | Day | Room | Status |
 |:---:|---|:---:|
-| Pre-event | [Snow Trail](./Advent%20of%20Cyber%202026/README.md) | ✅ |
+| Pre-event | [Snow Trail](./Advent%20of%20Cyber%202026/Snow%20Trail/README.md) | ✅ |
+| Day 1 | [Who's Home?](./Advent%20of%20Cyber%202026/Who's%20Home%3F/README.md) | ✅ |
 
 *Room names and challenge details will be added as they become available.*
 
