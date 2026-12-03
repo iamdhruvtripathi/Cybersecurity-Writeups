@@ -1,4 +1,4 @@
-<img width="1099" height="793" alt="image" src="https://github.com/user-attachments/assets/9e0a2277-8056-4669-9af4-879e2bfb5ded" /><p align="center">
+<p align="center">
   <img src="https://assets.tryhackme.com/img/logo/tryhackme_logo_full.svg" width="150" alt="TryHackMe Logo">
 </p>
 
