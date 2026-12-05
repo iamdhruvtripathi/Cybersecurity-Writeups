@@ -58,3 +58,5 @@ Most of it was exactly what she'd expect. But then she spots something tucked in
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/6d6e1536-00ce-41b1-a849-e7d15f0b0905" />
 </p>
+
+- Answer: `THM{m3rry_chr1stm4s_mcsk1dy}`
