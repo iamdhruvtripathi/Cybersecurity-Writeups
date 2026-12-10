@@ -18,7 +18,7 @@ Type: Advent of Cyber 2026
 Difficulty: Easy
 
 Description:
-Everyone in Wareville got the same email. Except McSkidy. Learn to spot phishing before it gets you.
+Learn directory brute-forcing with Gobuster to take control of a website.
 ```
 
 ## Introduction
