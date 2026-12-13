@@ -36,3 +36,37 @@ Which is why the alert now flashing on her board makes her sit forward. The Band
 McSkidy grins. If the Bandits' files are there for the taking, she's going in after them the exact same way they did. No key. No password. Time to sneak past the front door.
 
 ## Solution
+
+### What type of vulnerability allows an attacker to manipulate SQL queries through user input?
+
+- This vulnerability happens when a website or application doesn’t properly check user input before using it in database queries. This can allow someone to change how the query works and access information they shouldn’t be able to see
+
+- Answer: `SQL Injection`
+
+### What is the flag displayed on the admin dashboard after successfully bypassing the login?
+
+- We can use this SQL injection query `' OR 1=1--`. The `'` closes the original text input, `OR 1=1` adds a condition that is always true, and `--` comments out the rest of the query. This can trick the application into accepting the login without checking the correct password
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/fa4c30db-6c21-42a4-826d-abe73a500202" />
+</p>
+
+- We were successfully able to bypass authentication and get the flag
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2c59bbb9-6131-4397-b67a-88046e1a926a" />
+</p>
+
+- Answer: `THM{SN34K3D_P45T_TH3_FR0NT_D00R}`
+
+### What type of SQL query defence treats user input as data rather than executable code?
+
+- This defense separates user input from the SQL command itself, so anything entered is treated as regular data instead of part of the query. This helps prevent attackers from changing how the database executes a query
+
+- Answer: `Parameterised Queries`
+
+### In SQL, what is the name for the `--` sequence that tells the database to ignore the rest of a line?
+
+- The is used to add a note or explanation in a SQL statement. Anything after it on the same line is ignored by the database
+
+- Answer: `comment`
