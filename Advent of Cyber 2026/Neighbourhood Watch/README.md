@@ -78,3 +78,25 @@ She cannot walk to every computer in town, and she does not need to, because eve
 - This is a saved record of an event or activity that happens on a device or system. It helps keep track of what happened and can be reviewed later
 
 - Answer: `log`
+
+### Before any detection rule matches it, what do we call the single generator controller access at 08:05?
+
+- This is a single action recorded at a specific time, such as a generator controller being accessed at 08:05, is an individual occurrence. It represents something that happened before any detection rules evaluate it
+
+- Answer: `Event`
+
+### In Task 3, which document does McSkidy check against the 08:05 generator alert? Enter the name of the document shown just below the alert.
+
+- We can see the name of the document McSkidy checks below
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/f0f1669b-51a4-4da8-b9fc-356ee8bbbe93" />
+</p>
+
+- Answer: `maintenance schedule`
+
+### Does an alert alone confirm that an incident has happened?
+
+- An alert does not automatically mean a security incident has occurred. It simply means suspicious activity was detected and needs to be reviewed by a security analyst
+
+- Answer: `No`
