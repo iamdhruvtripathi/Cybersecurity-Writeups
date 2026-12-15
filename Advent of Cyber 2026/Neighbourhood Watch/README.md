@@ -54,3 +54,27 @@ She cannot walk to every computer in town, and she does not need to, because eve
 </p>
 
 - Answer: `school.wareville.local`
+
+### What is the platform that collects logs from across the network and applies detection rules to them?
+
+- This platform gathers log data from different devices and systems across a network. It analyzes the information and looks for unusual activity or possible security threats
+
+- Answer: `SIEM`
+
+### Logs that come from a device itself, such as a laptop or server, are which kind of log source?
+
+- These logs are created directly by individual devices, such as laptops, desktops, or servers. They record activity and events happening on that specific device
+
+- Answer: `host`
+
+### What does a SIEM apply to the collected logs to decide what needs a person's attention?
+
+- A SIEM uses specific conditions to review collected logs and identify unusual or suspicious activity. These help determine which events may need further investigation by a person
+
+- Answer: `detection rules`
+
+### What do we call a stored record of one or more events?
+
+- This is a saved record of an event or activity that happens on a device or system. It helps keep track of what happened and can be reviewed later
+
+- Answer: `log`
