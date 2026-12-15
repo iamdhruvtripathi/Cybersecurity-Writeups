@@ -81,7 +81,7 @@ She cannot walk to every computer in town, and she does not need to, because eve
 
 ### Before any detection rule matches it, what do we call the single generator controller access at 08:05?
 
-- This is a single action recorded at a specific time, such as a generator controller being accessed at 08:05, is an individual occurrence. It represents something that happened before any detection rules evaluate it
+- This single action recorded at a specific time, such as a generator controller being accessed at 08:05, is an individual occurrence. It represents something that happened before any detection rules evaluate it
 
 - Answer: `Event`
 
@@ -100,3 +100,33 @@ She cannot walk to every computer in town, and she does not need to, because eve
 - An alert does not automatically mean a security incident has occurred. It simply means suspicious activity was detected and needs to be reviewed by a security analyst
 
 - Answer: `No`
+
+### Which destination was not approved for GRID-TRAIN-01?
+
+- We know the grid controller connected to an IP address that was not on its approved destination list
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/a4138de2-bbbd-4891-b6d3-6468a8f2329b" />
+</p>
+
+- Answer: `10.10.24.19`
+
+### In Wareville Watch, find the 08:14 timeline entry for the grid controller. What does the Result column say? Enter the two-word result in lowercase.
+
+- When we look at the timeline table, the 08:14 entry shows that the grid controller stopped sending its heartbeat
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/9b600ed3-15c2-4bd6-8c9a-4b3f7326dfc9" />
+</p>
+
+- Answer: `The controller heartbeat stopped`
+
+### In Wareville Watch, after you pin the two timeline entries, which action should McSkidy choose for the alert? Enter the action exactly as it appears on the decision screen.
+
+- The correct action is shown below. The unusual connection and lost heartbeat need further review before confirming an incident
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/8f8c55a7-509e-4cfd-82da-1aef3df133e5" />
+</p>
+
+- Answer: `Escalate for investigation`
