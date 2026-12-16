@@ -76,3 +76,27 @@ That little program is a piece of malware, and today you're going to help McSkid
 - Cracked software is not safe because it can contain hidden malware that may steal your information or harm your computer. It's always better to download software from trusted sources
 
 - Answer: `Nay`
+
+### What is the flag hidden among the stolen logins?
+
+- We can run the password stealer and check the stolen login details and find that one of the entries is actually a hidden flag instead of a regular password
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/5e1e7a82-e435-46cc-9764-560072743dfa" />
+</p>
+
+- Answer: `THM{y0ur_br0ws3r_sp1lls_secr3ts}`
+
+### When you pointed the tool at the password manager vault, what did it manage to steal? (One word)
+
+- We can see that the tool was unable to steal anything from the password manager vault, showing that it offers better protection for saved passwords
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/55e296a6-db2f-4c8a-86dd-b00d8f6cffab" />
+</p>
+
+- Answer: `Nothing`
+
+### I understand what an info stealer is, and I know the habits that stop it!
+
+- Answer: `No answer needed`
