@@ -34,3 +34,21 @@ On one recovered machine, she finds something small and unremarkable: a tiny pro
 That little program is a piece of malware, and today you're going to help McSkidy understand exactly what it is and how the town can shut it down. Don't worry: there's no complicated code to pull apart here. This is about awareness. By the end, you'll know what this kind of thing does, why it works, and the handful of simple habits that stop it cold.
 
 ## Solution
+
+### What two words is "malware" short for?
+
+- This refers to harmful programs or files designed to damage a computer, steal personal information, or gain access to a system without permission
+
+- Answer: `Malicious Software`
+
+### Which type of malware pretends to be something safe so that you'll open it?
+
+- This disguises itself as a harmless or useful file or program to trick someone into opening or downloading it. Once opened, it can harm the computer or give attackers unauthorized access
+
+- Answer: `Trojan`
+
+### Which type of malware quietly watches and steals your data? (One word)
+
+- This secretly monitors your activity and collects personal information without your knowledge or permission
+
+- Answer: `Spyware`
