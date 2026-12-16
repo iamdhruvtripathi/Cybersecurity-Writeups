@@ -42,3 +42,21 @@ Little does she know, that grubby sticky note is exactly what she is about to ne
 Our job in this room is to sit next to McSkidy and do what she is about to do: open that capture, work out how the GET Bandits switched off the town, and follow the trail back to wherever they are operating from. Everything here happens in a graphical tool called Wireshark. There is no command line, no scripting, just clicking, filtering, and reading.
 
 ## Solution
+
+### What do we call a single "envelope" of data sent across a network?
+
+- This can be thought of as a small bundle of data sent from one device to another across a network. Each bundle is handled separately as it travels to its destination
+
+- Answer: `Packet`
+
+### What piece of information acts like the "from" and "to" address on that envelope?
+
+- This information can be used to identify where the data is coming from and where it needs to go, similar to a return and destination address on an envelope
+
+- Answer: `IP address`
+
+### What is the name for a saved recording of network traffic? (Four-letter term)
+
+- We can use this file to save and review network traffic that has been captured. It allows us to look back at the data sent across a network
+
+- Answer: `PCAP`
