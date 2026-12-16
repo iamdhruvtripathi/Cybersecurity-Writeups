@@ -52,3 +52,27 @@ That little program is a piece of malware, and today you're going to help McSkid
 - This secretly monitors your activity and collects personal information without your knowledge or permission
 
 - Answer: `Spyware`
+
+### According to this task, what should you use instead of your browser to store your passwords? (Two words)
+
+- This is a safer way to keep your passwords organized and protected instead of saving them directly in your browser
+
+- Answer: `Password Manager`
+
+### What is the name of the security habit, often called "two-step verification," that requires a second thing besides your password to log in? (Two words, or its three-letter abbreviation)
+
+- This adds an extra layer of security by requiring another form of verification, such as a code sent to your phone, along with your password when logging in
+
+- Answer: `Multi-Factor Authentication`
+
+### The info stealer can read your scrambled browser passwords because the key that unlocks them is kept on the same [ ? ] as the passwords. (One word)
+
+- This means the password protection key is stored in the same place as the saved passwords, making it easier for malware on the device to access them
+
+- Answer: `Computer`
+
+### Is a cracked copy of expensive software a safe way to save money? (Yea/Nay)
+
+- Cracked software is not safe because it can contain hidden malware that may steal your information or harm your computer. It's always better to download software from trusted sources
+
+- Answer: `Nay`
