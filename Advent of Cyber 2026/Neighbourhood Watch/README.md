@@ -130,3 +130,69 @@ She cannot walk to every computer in town, and she does not need to, because eve
 </p>
 
 - Answer: `Escalate for investigation`
+
+### In Task 5, find the paragraph beginning “That gap is the difference”. What does McSkidy call the grid activity at this stage? Enter one word from that paragraph.
+
+- The activity shows suspicious behavior, but there is not enough evidence to confirm exactly what happened. It remains something that needs further investigation
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/3bcf94ce-35bc-4583-8d8c-ae573842dfbc" />
+</p>
+
+- Answer: `lead`
+
+### In Task 5, read the paragraph beginning “A good hand-off keeps two things apart”. Does the evidence support naming who caused the grid activity? Enter yes or no.
+
+- Below, the available evidence shows unusual activity, but it does not identify who caused it. We should avoid making assumptions without proof
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b71f7756-4196-41bd-8034-86068ce8dd45" />
+</p>
+
+- Answer: `No`
+
+### Complete the patrol in Wareville Watch. What is the flag revealed on the case-closed screen?
+
+- Below, we can start by clicking on `Begin patrol`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2e3011c5-380e-46cd-9ce9-bad6e4c3e7a8" />
+</p>
+
+- We can see where the connection started by looking next to `Source:`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/f4fd7235-3038-41ea-8bbb-de76f520400f" />
+</p>
+
+- We can tell where the connection is going by looking next to `Destination:`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/55a8cb85-0e0e-4409-a410-bb7568e80326" />
+</p>
+
+- We know this is expected activity because it matches the daily generator status check scheduled for 08:05
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/c59561f8-a340-4a99-8e38-b55d5dfc2885" />
+</p>
+
+- Here, we pinned two important pieces of evidence which were the three connections to an unapproved destination and the controller's heartbeat stopping immediately afterward. We escalated the alert because there wasn't enough evidence to confirm what happened or who caused it
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/af26ae47-9221-426d-a36e-437b65ce1778" />
+</p>
+
+- We highlighted three important pieces of information to create the hand-off which were the affected asset (GRID-TRAIN-01), the three connections to an unapproved destination before the heartbeat stopped, and the need for further investigation
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2c40bec5-5b20-4de7-a16d-899e86b166e0" />
+</p>
+
+- We closed the case successfully and found the flag
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/db18d414-3281-46fb-9786-9ab17200d895" />
+</p>
+
+- Answer: `THM{EV1DENCE_B4_CL41MS}`
