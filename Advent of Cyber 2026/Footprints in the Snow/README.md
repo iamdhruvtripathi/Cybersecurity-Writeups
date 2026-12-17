@@ -44,3 +44,9 @@ Your mission is to help McSkidy investigate the compromised server, understand h
 </p>
 
 - Answer: `1002`
+
+### Which tool do attackers regularly use for brute-force attacks?
+
+- Brute-force attacks involve repeatedly trying different usernames and passwords until the correct login details are found. Attackers use automated tools to make this process faster
+
+- Answer: `hydra`
