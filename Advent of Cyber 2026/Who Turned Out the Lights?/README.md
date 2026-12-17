@@ -102,3 +102,43 @@ Our job in this room is to sit next to McSkidy and do what she is about to do: o
 </p>
 
 - Answer: `townhall:gingerbread`
+
+### What User-Agent is the attacker using on their requests?
+
+- Going through the packets, I saw that packet `41` contained an unusual `User-Agent` value, which we can reasonably confirm that this was the attacker's `User-Agent`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/0bc4423e-0ec9-4c16-b300-bbf2031db0bc" />
+</p>
+
+- Answer: `GET-Bandits/1.0`
+
+### What page did the attacker request to cut the power?
+
+- Following the HTTP stream for the attacker's traffic in packet `79`, we can see there is a `POST` request sent with the shutdown payload and a server response confirming the grid was taken offline, which reveals the targeted page
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b8eabd1c-b4b9-46ab-bffb-514c784aee84" />
+</p>
+
+- Answer: `/admin/blackout`
+
+### What credentials did the attacker use to log into the Wareville Power Grid admin page?
+
+- Inspecting packet `67`, I expanded the HTTP Authorization header to view the decoded credentials used by the attacker to authenticate to the admin page
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/64e7a465-8ae0-49b8-8ba7-2e559c6df42b" />
+</p>
+
+- Answer: `gridops:black0ut`
+
+### Following the streams, what flag did you find?
+
+- Following the HTTP stream for packet `152`, I saw a `/checkin` request from the attacker's `User-Agent` and found the flag inside the server's response
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/fad83860-6160-452c-bddf-3dd3b74990c2" />
+</p>
+
+- Answer: `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}`
