@@ -63,7 +63,7 @@ Your mission is to help McSkidy investigate the compromised server, understand h
 
 ### Which IP address was used for the brute-force attack?
 
-- We can see below on the right side the IP address that is doing the brute-force attacl
+- We can see below on the right side the IP address that is doing the brute-force attack
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/330444d0-761b-4636-9e8c-4a5b7619bc69" />
