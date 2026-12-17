@@ -63,7 +63,7 @@ Your mission is to help McSkidy investigate the compromised server, understand h
 
 ### Which IP address was used for the brute-force attack?
 
-- We can see below on the right side the IP address that is doing the brute-force attack
+- The IP address responsible for the brute-force attack can be identified by looking at the source IP shown next to the failed login attempts below
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/330444d0-761b-4636-9e8c-4a5b7619bc69" />
@@ -73,10 +73,30 @@ Your mission is to help McSkidy investigate the compromised server, understand h
 
 ### Which users were targeted by the brute-force attack? List them in alphabetical order.
 
-- From the previous screenshot of the previous question, we know there was the `it-support` and `it-backup` account but scrolling all the way down gives us the third account being targeted as well
+- From the previous screenshot, we know there was the `it-support` and `it-backup` account but scrolling all the way down gives us the third account being targeted as well
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/313aefdc-8774-48cd-8e70-3119055cc544" />
 </p>
 
 - Answer: `it-admin, it-backup, it-support`
+
+### Which of the user accounts actually exists on the system?
+
+- By reviewing the log entries, we can see that `it-support` is the only account that actually exists on the system. The other two accounts are marked as `invalid user`, meaning they do not exist
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/613c1623-b68c-4611-adb1-f8867f4f4d76" />
+</p>
+
+- Answer: `it-support`
+
+### When was the active user's password first cracked during the brute-force attack? (Answer Format: YYYY-MM-DD HH:MM:SS)
+
+- By filtering for accepted passwords with `grep "Accepted password" auth.log.1`, we can see the first time the user's password was successfully cracked
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/7ec2a317-c15a-41e6-8708-a98ebe65deec" />
+</p>
+
+- Answer: `2026-07-28 10:27:29`
