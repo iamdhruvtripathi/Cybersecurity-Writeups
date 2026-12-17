@@ -34,3 +34,13 @@ Inside the server is valuable information about the attackers' next move. The on
 Your mission is to help McSkidy investigate the compromised server, understand how brute-force attacks work, and learn how defenders detect and prevent them.
 
 ## Solution
+
+### What UID number do you see after running the id command on the compromised host?
+
+- We can determine the user identity and privilege level on the compromised host by running the `id` command in the terminal. Looking below, we can see our assigned User ID listed right after `uid=`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/3929a881-a97f-4834-ad72-32520c982dc6" />
+</p>
+
+- Answer: `1002`
