@@ -60,3 +60,45 @@ Our job in this room is to sit next to McSkidy and do what she is about to do: o
 - We can use this file to save and review network traffic that has been captured. It allows us to look back at the data sent across a network
 
 - Answer: `PCAP`
+
+### Which display filter shows only web (website) traffic?
+
+- We can use this filter to show only web traffic in the network capture, making it easier to focus on website-related communication
+
+- Answer: `http`
+
+### In the packet list, which column tells us which computer a packet was sent to?
+
+- This column can be used to see which computer or device the packet is being sent to
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/6ee40a0e-50eb-40a8-9044-737d712c83e8" />
+</p>
+
+- Answer: `Destination`
+
+### Using Follow HTTP Stream on the training file, what single word appears in the page title?
+
+- We can type `http` into the display filter to show only web traffic, then use `Follow HTTP Stream` to view the website's communication and find the word between the `<title>` tags
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/42b77a9d-861b-45e3-84db-d2d6f757b0d9" />
+</p>
+
+- Answer: `welcome`
+
+### The staff login page rejects one request and accepts the next. What credentials does the accepted request use to log in?
+
+- We can see that the second successful login is shown in packets `28` and `32`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/820fb051-837d-4b07-99fe-6dc62fbe272e" />
+</p>
+
+- Clicking on packet `28`, we can see the actual username and password next to `Credentials:`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/838f4e65-3317-4248-87ed-c2917f7c661e" />
+</p>
+
+- Answer: `townhall:gingerbread`
