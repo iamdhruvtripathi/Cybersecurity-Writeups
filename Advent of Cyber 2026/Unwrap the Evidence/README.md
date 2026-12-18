@@ -129,7 +129,7 @@ This is digital forensics: the art of examining a file the way a detective exami
 
 ### According to the recovered note, what is the IP address of the GET Bandits' control server?
 
-- We can use `unzip grid_dump` to extract the contents of the hidden ZIP archive, which gives us the `orders.txt` file. Then, using `cat orders.txt`, we can read the recovered note and find the IP address of the GET Bandits' control server
+- Using the password we got from the previous task, we can use `unzip grid_dump` to extract the contents of the hidden ZIP archive, which gives us the `orders.txt` file. Then, using `cat orders.txt`, we can read the recovered note and find the IP address of the GET Bandits' control server
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2fbfb0b5-9d8c-40d0-bdcf-be4f9939b0e6" />
