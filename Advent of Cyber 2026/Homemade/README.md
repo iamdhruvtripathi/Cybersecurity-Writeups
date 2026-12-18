@@ -32,3 +32,9 @@ You are McSkidy, working alone from your SOC hall on generator power. An EDR ale
 Your job is to walk backward through the logs, stage by stage, and reconstruct exactly what the GET Bandits did to this machine before the blackout.
 
 ## Solution
+
+### What is the name of the project that catalogs known Windows LOLBins and their documented abuse techniques?
+
+- This project is a reference that documents built-in Windows tools that can be misused for malicious purposes. It helps security researchers and IT professionals understand how these tools can be abused and recognize suspicious activity in Windows environments
+
+- Answer: `LOLBAS`
