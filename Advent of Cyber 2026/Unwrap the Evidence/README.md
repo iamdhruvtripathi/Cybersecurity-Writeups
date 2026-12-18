@@ -93,7 +93,7 @@ This is digital forensics: the art of examining a file the way a detective exami
 
 ### Paste the GPS coordinates into a mapping service. Which city do they point to?
 
-- Using the command `exiftool -c "%.6f" -GPSPosition grid_dum`p, we can extract the GPS coordinates stored in the photo's metadata. The `-GPSPosition` option retrieves the latitude and longitude, while `-c "%.6f"` displays the coordinates with six decimal places. We can then paste these coordinates into a mapping service to identify the city where the photo was taken
+- Using the command `exiftool -c "%.6f" -GPSPosition grid_dump`, we can extract the GPS coordinates stored in the photo's metadata. The `-GPSPosition` option retrieves the latitude and longitude, while `-c "%.6f"` displays the coordinates with six decimal places. We can then paste these coordinates into a mapping service to identify the city where the photo was taken
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/d7149535-3d1e-4694-85e8-a7d80f7fc328" />
