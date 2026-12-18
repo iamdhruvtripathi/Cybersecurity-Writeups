@@ -83,7 +83,7 @@ Your job is to walk backward through the logs, stage by stage, and reconstruct e
 
 ### Where is the file written to disk as a result of the command?
 
-- Looking at Sysmon Event ID `11`, we can see where the file gets written to the disk next to the field `Image:`
+- Looking at Sysmon Event ID `11`, we can see where the file gets written to the disk next to the field `TargetFileName`
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/99d58668-8c6c-44ba-8640-a274e1ca8de5" />
