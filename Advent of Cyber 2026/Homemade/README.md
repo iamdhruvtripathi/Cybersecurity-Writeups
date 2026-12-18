@@ -48,3 +48,19 @@ Your job is to walk backward through the logs, stage by stage, and reconstruct e
 </p>
 
 - Answer: `explorer.exe`
+
+### After decoding the Base64 command, what URL does the script attempt to download from?
+
+- We can copy this Base64 encoded command straight into CyberChef
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2bf85929-a092-4dd6-bc9c-0d693ff14347" />
+</p>
+
+- Pasting it into CyberChef, we get the full URL
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/edbcb41f-2cb8-4d51-bfb0-11f04e901790" />
+</p>
+
+- Answer: `http://179.197.236.7/update.ps1`
