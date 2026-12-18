@@ -90,3 +90,23 @@ Your job is to walk backward through the logs, stage by stage, and reconstruct e
 </p>
 
 - Answer: `C:\Windows\stage2.exe`
+
+### What native Windows utility is used to establish persistence in this stage?
+
+- Looking at Sysmon Event ID `1`, we can see below which native Windows utility is being used for persistence
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/485ab416-e278-4d3c-8679-a1c1475cbd6a" />
+</p>
+
+- Answer: `schtasks.exe`
+
+### What user context does the scheduled task run as?
+
+- Below, the `/ru` parameter specifies which user account the scheduled task will run under. In this case, it is set to `SYSTEM`, meaning the task runs under the built-in Windows SYSTEM account, which has very high privileges on the machine rather than running under a regular user account
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/d8b5edd6-15c8-4954-8f4b-f4ba13bd8d21" />
+</p>
+
+- Answer: `SYSTEM`
