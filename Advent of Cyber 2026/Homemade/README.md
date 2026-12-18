@@ -38,3 +38,13 @@ Your job is to walk backward through the logs, stage by stage, and reconstruct e
 - This project is a reference that documents built-in Windows tools that can be misused for malicious purposes. It helps security researchers and IT professionals understand how these tools can be abused and recognize suspicious activity in Windows environments
 
 - Answer: `LOLBAS`
+
+### Which process is the parent of `powershell.exe` in the Sysmon log?
+
+- We can see below the parent process below next to `ParentImage:`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b0efa112-eb2d-4388-a43b-11dac42ae235" />
+</p>
+
+- Answer: `explorer.exe`
