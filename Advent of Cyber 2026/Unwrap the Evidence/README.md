@@ -15,7 +15,7 @@
 
 ```
 Type: Advent of Cyber 2026
-Difficulty: Easy
+Difficulty: Medium
 
 Description:
 The GET Bandits blacked out Wareville. Revive their corrupted evidence file and uncover the secrets hidden inside.
