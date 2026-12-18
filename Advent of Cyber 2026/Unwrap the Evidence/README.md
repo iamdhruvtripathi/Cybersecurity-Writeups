@@ -106,3 +106,43 @@ This is digital forensics: the art of examining a file the way a detective exami
 </p>
 
 - Answer: `London`
+
+### What password did you find hidden inside the file?
+
+- Using the command `strings grid_dump`, we can extract readable text from the file. This helps us find any hidden text or information stored inside the image, including a password that may not be visible when viewing the picture normally
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/eb21109e-002e-4cfc-a433-feb6bf2ba90d" />
+</p>
+
+- Answer: `bl4ck0ut`
+
+### According to the `binwalk` output, what type of file is hidden inside the image?
+
+- We can use `binwalk grid_dump` to scan the image for hidden files or embedded data. It identifies different file signatures within the image, helping us determine what type of file is hidden inside it. Below we can see there is one other archive hidden inside this image
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/c059cd52-7a72-4eed-8a21-6b47cb0ad980" />
+</p>
+
+- Answer: `ZIP`
+
+### According to the recovered note, what is the IP address of the GET Bandits' control server?
+
+- We can use `unzip grid_dump` to extract the contents of the hidden ZIP archive, which gives us the `orders.txt` file. Then, using `cat orders.txt`, we can read the recovered note and find the IP address of the GET Bandits' control server
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2fbfb0b5-9d8c-40d0-bdcf-be4f9939b0e6" />
+</p>
+
+- Answer: `10.10.13.37`
+
+### According to the note, what must be disabled to restore the power?
+
+- In `orders.txt`, we can see what needs to be disabled
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/8f216207-1cfb-4c79-9e47-87ae6a892184" />
+</p>
+
+- Answer: `grid lockout`
