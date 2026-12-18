@@ -41,7 +41,7 @@ Your job is to walk backward through the logs, stage by stage, and reconstruct e
 
 ### Which process is the parent of `powershell.exe` in the Sysmon log?
 
-- Looking at the Sysmon Event ID `1` log which shows process creation details, we can see below the parent process below next to `ParentImage:` field
+- Looking at the Sysmon Event ID `1` log which shows process creation details, we can see the parent process below next to `ParentImage:` field
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b0efa112-eb2d-4388-a43b-11dac42ae235" />
