@@ -89,3 +89,33 @@ The GET Bandits signed this contract together, but Echo tells McSkidy that Techo
 </p>
 
 - Answer: `no`
+
+### Which step of the method turns the brief into one precise question?
+
+- This step takes the assessment brief and turns it into a clear, focused question. It helps the tester understand exactly what they are trying to find out during the assessment
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b6fc7e73-67b7-4909-ac13-4891f25e6866" />
+</p>
+
+- Answer: `define the goal`
+
+### What should decide the tester's next question?
+
+- The tester should use the evidence they have gathered to decide what to ask or investigate next. Each next step should be based on actual findings rather than assumptions
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/52bb88fb-a13d-48e1-bff1-201a5bef5a54" />
+</p>
+
+- Answer: `evidence`
+
+### Which step of the method is reconnaissance?
+
+- This step involves collecting background information about the target system. It helps the tester understand the environment and identify relevant details before moving forward
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/5586645e-a769-4128-98c7-3c58725347c9" />
+</p>
+
+- Answer: `gather information`
