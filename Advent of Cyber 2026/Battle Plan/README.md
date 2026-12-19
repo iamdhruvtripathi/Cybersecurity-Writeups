@@ -59,3 +59,33 @@ The GET Bandits signed this contract together, but Echo tells McSkidy that Techo
 "Every move I made stayed inside that scope, and Techo stopped respecting it," Echo says.
 
 ## Solution
+
+### Which system is in scope for this assessment?
+
+- This identifies the specific system being reviewed as part of the assessment. It helps establish the scope and ensures the assessment focuses on the correct environment. We can see below which system is in scope
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2f53c3b4-f543-4b8f-af3f-57bfdff60d50" />
+</p>
+
+- Answer: `GRID-TRAIN-01`
+
+### Which part of the assessment brief tells the tester when to stop?
+
+- This refers to the section that defines the limits of the assessment. It tells the tester when testing activities should stop to avoid going beyond the agreed scope
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/f051379c-12fc-4549-a910-897e6a2a4aeb" />
+</p>
+
+- Answer: `stop condition`
+
+### Halfway through the test, Echo spots a likely way into WAREVILLE-GRID-PROD. Does the brief permit testing it? (yes/no)
+
+- The brief does not allow testing outside the approved scope. Even if a potential access point is discovered, the tester must not proceed without explicit authorization
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/9727fc74-af4b-4036-8314-317a82da31c4" />
+</p>
+
+- Answer: `no`
