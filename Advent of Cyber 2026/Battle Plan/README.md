@@ -119,3 +119,29 @@ The GET Bandits signed this contract together, but Echo tells McSkidy that Techo
 </p>
 
 - Answer: `gather information`
+
+### What do we call gathering information before active testing?
+
+- This is the process of learning about the target system before carrying out any active testing. It helps the tester understand the environment and prepare for the assessment
+
+- Answer: `reconnaissance`
+
+### Which approved account reaches the training controller?
+
+- Below, this identifies the authorized account used to access the training controller. It ensures the tester uses the approved account rather than an unapproved one
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/56056876-60ef-45ce-bb71-5cfc0fa1f484" />
+</p>
+
+- Answer: `test-grid-operator`
+
+### Which destination receives the three harmless test signals?
+
+- We can see below the approved destination for the harmless test signals. It ensures the signals are sent only to the intended training environment
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/6031715b-f63c-4f74-b851-8b1d6cc3530f" />
+</p>
+
+- Answer: `10.10.24.19`
