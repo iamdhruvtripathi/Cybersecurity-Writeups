@@ -4,7 +4,7 @@
 
 # 👁️ Casing the Joint
 
-| **Room Name** | Casing the Jointn |
+| **Room Name** | Casing the Joint |
 | ----------------------------- | ----------------------------------------------------- |
 | **Platform** | TryHackMe |
 | **Event** | Advent of Cyber 2026 |
