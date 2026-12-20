@@ -171,3 +171,33 @@ The GET Bandits signed this contract together, but Echo tells McSkidy that Techo
 - The test should only continue until the required evidence has been collected and the system is back to normal. This rule makes sure testing stops at the right time and does not go beyond what is necessary
 
 - Answer: `stop condition`
+
+### Which part of a finding records what was directly observed?
+
+- This section describes what was actually seen or recorded during the test. It focuses on the facts and observations rather than opinions or assumptions
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/4f46eba9-0bf5-4cd0-b9cf-a19957e80d1d" />
+</p>
+
+- Answer: `Evidence`
+
+### Which part of a finding records what the assessment did not test or prove?
+
+- This section explains what was not tested or confirmed during the assessment. It helps make clear what the results do not cover and avoids making claims beyond what was actually proven
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/471e4885-f5b6-44dd-be8e-cf654964e313" />
+</p>
+
+- Answer: `Limitation`
+
+### Under which scope label does Techo's production-grid card appear?
+
+- The production-grid card is listed under a scope label showing that it is not included in the approved testing area. This means the tester should not interact with or test that environment
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/0684e6f6-d854-4199-bdaa-bd605e8c4c40" />
+</p>
+
+- Answer: `out of scope`
