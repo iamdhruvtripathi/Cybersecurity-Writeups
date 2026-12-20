@@ -145,3 +145,29 @@ The GET Bandits signed this contract together, but Echo tells McSkidy that Techo
 </p>
 
 - Answer: `10.10.24.19`
+
+### What was paused to prove the risk?
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/c4266731-a4d8-4c07-91ab-d932ddfe80bc" />
+</p>
+
+- The heartbeat was paused to show what could happen if the system stopped receiving regular signals. This helped demonstrate the potential risk and how it could affect the system's normal operation
+
+- Answer: `heartbeat`
+
+### What must the tester do immediately after the interruption is recorded?
+
+- Once the interruption is recorded, the tester must bring the system back to its normal state as soon as possible. This helps make sure everything continues running properly
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/14a57aa9-b3f2-402f-af68-5f9a2908c2a5" />
+</p>
+
+- Answer: `restore the heartbeat`
+
+### Once the heartbeat is restored and the proof is recorded, the test must end. In The Signed Brief in Task 1, what two-word term names the rule that tells you when to stop testing?
+
+- The test should only continue until the required evidence has been collected and the system is back to normal. This rule makes sure testing stops at the right time and does not go beyond what is necessary
+
+- Answer: `stop condition`
