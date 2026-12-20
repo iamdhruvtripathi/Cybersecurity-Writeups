@@ -67,7 +67,7 @@ You're running McSkidy's recon. Let's map the grid.
 
 ### What is the port-knock sequence broadcast by the Techo-relay on UDP 40311?
 
-- We can use `sudo nmap -sUVC -p 40311 10.68.189.211` to scan UDP port `40311` and gather information about the service running on it. The `-sU` checks UDP ports, `-sV` tries to identify the service and its version, and `-sC` runs default scripts to gather additional information. Furthermore, port knocking is a technique where a system expects connections to a specific sequence of ports before allowing access to a service
+- We can use `sudo nmap -sUVC -p 40311 10.65.189.211` to scan UDP port `40311` and gather information about the service running on it. The `-sU` checks UDP ports, `-sV` tries to identify the service and its version, and `-sC` runs default scripts to gather additional information. Furthermore, port knocking is a technique where a system expects connections to a specific sequence of ports before allowing access to a service
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b678f722-6b63-430f-8e8b-f120a5349a06" />
