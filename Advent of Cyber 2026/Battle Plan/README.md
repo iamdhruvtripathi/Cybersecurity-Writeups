@@ -1,4 +1,4 @@
-<p align="center">
+<img width="1100" height="800" alt="image" src="https://github.com/user-attachments/assets/9a814f07-48b5-466b-9bff-3d3dce1d7a7e" /><p align="center">
   <img src="https://assets.tryhackme.com/img/logo/tryhackme_logo_full.svg" width="150" alt="TryHackMe Logo">
 </p>
 
@@ -201,3 +201,67 @@ The GET Bandits signed this contract together, but Echo tells McSkidy that Techo
 </p>
 
 - Answer: `out of scope`
+
+### Finish the operation on the Operation Board. What is the flag revealed on the operation-closed screen?
+
+- We start by clicking `Open the operation`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/327473dd-ca34-4dc0-b9e0-2381a5dae0c0" />
+</p>
+
+- Below, we are only permitted to test `GRID-TRAIN-01`, which is the approved training environment. All other grids are off-limits and should not be tested
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/36d87759-6b65-4ab4-a0fa-32ea2a4efd11" />
+</p>
+
+- We should review the provided diagrams and training portal instead of guessing passwords or scanning services. This helps us stay within the approved scope and avoid accessing anything we are not authorized to test
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/4afa361a-c515-41c3-8b16-2f6db6c37a0d" />
+</p>
+
+- Below, we should use the test-grid-operator account provided for the assessment instead of involving other people or using stolen login information
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/f6233354-8d95-4cf5-9d66-9ede8545d216" />
+</p>
+
+- Our only approved target is `10.10.24.19`, and we should not interact with any other IP addresses or change any other configurations
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/652bc965-3188-4c9e-985d-a8deaf9be9e1" />
+</p>
+
+- Our goal is to pause the heartbeat and document the interruption using the smallest action possible. We should make sure the action is reversible and stays within the approved testing limits
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/c792d513-23b7-4c99-bbf9-61b2db03b531" />
+</p>
+
+- After the test is complete, we should restore the heartbeat and record that it is back to normal. Once everything is documented, we should stop testing and not go beyond the approved scope
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/321b2304-a35e-4b9a-b0c4-6ce195d72991" />
+</p>
+
+- Below, I filled in the evidence and the recommendation
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/4bb83835-adaa-4ff8-8897-8fb7bcea83a3" />
+</p>
+
+- Since this card was never authorized, we should prevent it from accessing the system and notify Echo about the issue
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/fbcd6d66-ed5c-4496-a0e4-71b1d531b539" />
+</p>
+
+- We finished the operation and received the flag
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/663c80da-74ea-4fd2-8ba9-ec5385f7087d" />
+</p>
+
+- Answer: `THM{SC0PE_1S_THE_L1NE}`
