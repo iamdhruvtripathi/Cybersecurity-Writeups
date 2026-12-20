@@ -37,7 +37,7 @@ You're running McSkidy's recon. Let's map the grid.
 
 ### How many TCP ports were open on the initial nmap scan?
 
-- Using `nmap 10.65.89.211`, the scan below shows the open TCP ports on the target machine
+- Using `nmap 10.65.189.211`, the scan below shows the open TCP ports on the target machine
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/4ca03829-3e75-45ef-be4b-2eb25e90cd86" />
