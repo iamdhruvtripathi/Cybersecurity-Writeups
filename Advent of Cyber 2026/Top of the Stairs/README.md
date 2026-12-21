@@ -80,3 +80,41 @@ Over the next three tasks we will close that gap. We will connect to techo-relay
 </p>
 
 - Answer: `vertical`
+
+### Log in as bandit-hunter over SSH and run sudo --version. What sudo version is installed on Techo's box?
+
+- We can run `sudo --version` to get the `sudo` version
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/userattachments/assets/330cbb35-5c40-4278-b64c-6d7b24daaef4" />
+</p>
+
+- Answer: `1.9.15p5`
+
+### Which sudo command-line option does CVE-2025-32463 abuse to escalate to root?
+
+- This option allows `sudo` to run commands within a different root directory. A security flaw in how it handles this feature can lead to unauthorized privilege escalation
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/942d703e-0189-4d3f-bc56-02fbfae89d6f" />
+</p>
+
+- Answer: `--chroot`
+
+### The exploit places a malicious configuration file inside the fake root directory so that sudo loads an attacker-supplied library as root. What is the filename of that configuration file?
+
+- This file controls how Linux looks up information such as users, groups, and hostnames. The exploit takes advantage of how `sudo` reads this configuration file, causing it to load a library supplied by the attacker with elevated privileges
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/9d1ac2e1-c171-4d5e-8b97-c1179fc4cd17" />
+</p>
+
+- Answer: `nsswitch.conf`
+
+### Which sudo release fixed CVE-2025-32463, and is therefore the version you would upgrade to in order to defend against it?
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2c44448c-a39a-4cb4-833f-1989d4e2d024" />
+</p>
+
+- Answer: `1.9.17p1`
