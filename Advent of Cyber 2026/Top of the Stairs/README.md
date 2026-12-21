@@ -86,7 +86,7 @@ Over the next three tasks we will close that gap. We will connect to techo-relay
 - We can run `sudo --version` to get the `sudo` version
 
 <p align="center">
-<img width="90%" height="90%" alt="image" src="https://github.com/userattachments/assets/330cbb35-5c40-4278-b64c-6d7b24daaef4" />
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b01a2db0-0c65-4f19-aeba-034445d5abca" />
 </p>
 
 - Answer: `1.9.15p5`
