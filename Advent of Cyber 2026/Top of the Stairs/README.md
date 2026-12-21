@@ -113,6 +113,8 @@ Over the next three tasks we will close that gap. We will connect to techo-relay
 
 ### Which sudo release fixed CVE-2025-32463, and is therefore the version you would upgrade to in order to defend against it?
 
+- This is the patched version of sudo that addresses the security vulnerability. Upgrading to this release prevents attackers from exploiting the flaw to gain unauthorized administrator access
+
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2c44448c-a39a-4cb4-833f-1989d4e2d024" />
 </p>
