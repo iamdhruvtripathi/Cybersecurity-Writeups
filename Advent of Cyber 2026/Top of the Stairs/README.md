@@ -120,3 +120,13 @@ Over the next three tasks we will close that gap. We will connect to techo-relay
 </p>
 
 - Answer: `1.9.17p1`
+
+### Run the exploit, confirm you are root with `id`, and read `/root/flag.txt` to complete Techo's takedown. Click Check when you have the flag.
+
+- After running `exploit.sh`, we can use `id` to confirm that we have successfully gained root privileges. From there, we can read `/root/flag.txt` to retrieve the flag and confirm that the privilege escalation was successful
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/672c3f0b-b6e6-4841-94a6-2fcdbfff6d08" />
+</p>
+
+- Answer: `No answer needed`
