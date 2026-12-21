@@ -40,3 +40,43 @@ Echo has already done the hard part of getting you a way in. On techo-relay, we 
 Over the next three tasks we will close that gap. We will connect to techo-relay, hunt for the weakness on the box that Techo is exploiting, and climb from that low-privilege foothold all the way up to full administrative control of the box. That climb is the whole room: it is what keeps Wareville's power on, and it is the access McSkidy and Echo need to stay one step ahead of Techo.
 
 ## Solution
+
+### What is the name of the all-powerful Linux account, the one with user ID 0 that can read, write, or run anything on the machine?
+
+- This account has the highest level of access on a Linux system, meaning it can control files, change settings, and perform any action on the machine
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/ee582914-d3e9-445b-8786-764cbf925f10" />
+</p>
+
+- Answer: `root`
+
+### The Baron Samedit flaw abused the very command people trust to safely run things as an administrator. What is that command?
+
+- This command allows regular users to run specific tasks with administrator privileges. It is commonly used to perform system changes without logging in as the administrator
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/fb1f7bd2-8fbd-4688-8742-91c6485e82f7" />
+</p>
+
+- Answer: `sudo`
+
+### When the SUID bit is set on a program, it runs with the privileges of the file's ___, not the person who launched it. Fill in the blank with one word.
+
+- The SUID permission allows a program to run with the permissions of the account that owns the file, rather than the user who starts it
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/9a035007-39a4-4aa1-b669-d1a6404d6a9a" />
+</p>
+
+- Answer: `owner`
+
+### Moving straight up from an ordinary account to the admin account, rather than sideways into another account at the same permission level, is called ___ privilege escalation. Fill in the blank with one word.
+
+- This happens when a user gains higher-level permissions than they originally had. It means moving from a regular user account to an account with greater access
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/f142cf5a-35cf-4297-af3f-77be6a4b7145" />
+</p>
+
+- Answer: `vertical`
