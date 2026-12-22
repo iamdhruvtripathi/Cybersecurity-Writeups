@@ -30,3 +30,21 @@ Join McSkidy and Echo, as we learn the dangers of indirect prompt injection
 Techo has gone rogue. And McSkidy's best hope of stopping him is with the assistance of Echo. Having worked alongside Techo for some time, Echo knows how he thinks and how he operates. McSkidy asks if there's anything they can do, there must be a way in. But Techo has secured every door. At least, at first glance. Then Echo has a brainwave: the scheduling agent. He remembers Techo hardened it against prompt injection, but maybe not indirect prompt injection.
 
 ## Solution
+
+### What is the name given to the system instructions of an LLM?
+
+- This refers to the instructions that guide how an AI model should behave and respond to users. These instructions help set its role, rules, and boundaries
+
+- Answer: `System Prompt`
+
+### What type of attack would it be if an attacker planted a malicious instruction in a piece of documentation, which later hijacked an LLM and cohersed it into executing a malicious action?
+
+- This happens when harmful instructions are hidden in external content, such as documents or websites, and the AI follows them when processing that information, potentially causing unwanted actions
+
+- Answer: `Indirect Prompt Injection`
+
+### What type of attack would it be if an attacker sent a malicous prompt to an LLM which coerces it into executing a malicious action?
+
+- This happens when someone directly gives an AI harmful instructions through a prompt, trying to manipulate it into ignoring its normal rules and performing unwanted actions
+
+- Answer: `Direct Prompt Injection`
