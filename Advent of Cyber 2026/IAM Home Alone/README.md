@@ -44,3 +44,49 @@ Learn basic AWS enumeration and privilege escalation to regain access to your cl
 </p>
 
 - Answer: `6`
+
+### What is the name of the first role you found?
+
+- We can see below that the policy allows our user (`256860209833`) to request access to the `PowerPlantAuditRole` role, meaning we can temporarily take on that role and use the permissions assigned to it
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/3c8ee8f5-845b-4a22-80a0-0153fb0b832f" />
+</p>
+
+- Answer: `PowerPlantAuditRole`
+
+### What is the access code you found inside the vault?
+
+- We can open `passwords.txt` inside this S3 bucket
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/e7453958-a853-4e98-bdaf-6d2cb193bb12" />
+</p>
+
+- Downloading the file, we see the access code
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/5343e706-4883-47bf-8a83-6173d0c999ca" />
+</p>
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/2dff57ac-4c44-469a-8fcf-4d3a73e6e5b2" />
+</p>
+
+- Answer: `TechoWasHere99`
+
+### What is the name of the second role, the one found in the vault file?
+
+- For this one, we can click on `ops-access.txt`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/6d704721-259e-438d-bf7a-e4a0eadfdbe1" />
+</p>
+
+- Downloading and opening the file we can see the name of the second role
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/0916badc-84a9-4b0f-b3a2-fdc5db5029cc" />
+</p>
+
+- Answer: `PowerPlantOpsRole`
