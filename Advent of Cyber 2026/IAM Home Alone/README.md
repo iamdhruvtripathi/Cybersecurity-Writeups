@@ -90,3 +90,37 @@ Learn basic AWS enumeration and privilege escalation to regain access to your cl
 </p>
 
 - Answer: `PowerPlantOpsRole`
+
+### What is the flag returned once the Power Plant is unlocked?
+
+- We searched for the AWS Lambda function service and clicked on `PowerPlantUnlock`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/1e646f3c-3293-4b0e-bc06-05c4aa08a946" />
+</p>
+
+- Clicking the `Test` button, we can create a new test event named `PowerPlantUnlock`
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/7cd3d627-0e67-4933-97a8-827bf83c33dc" />
+</p>
+
+- However, when we did run the test, it said everything was locked
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/a683df72-cf0a-4141-a82a-098b5fb1b9bc" />
+</p>
+
+- What we can do instead is include the password that we found earlier in `passwords.txt` as an input
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b2127bbe-e0a0-4eae-a98b-51185bb43677" />
+</p>
+
+- I ran the lambda function again and we were successfully able to unlock the power plant alongside getting the flag
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/85a6e4e6-a330-4389-bdbb-42f441078144" />
+</p>
+
+- Answer: `THM{th3_f1n4l_sh0wd0wn}`
