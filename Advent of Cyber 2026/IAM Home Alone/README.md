@@ -93,7 +93,7 @@ Learn basic AWS enumeration and privilege escalation to regain access to your cl
 
 ### What is the flag returned once the Power Plant is unlocked?
 
-- We searched for the AWS Lambda function service and clicked on `PowerPlantUnlock`
+- We searched for the AWS Lambda service and clicked on `PowerPlantUnlock` function
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/1e646f3c-3293-4b0e-bc06-05c4aa08a946" />
@@ -105,7 +105,7 @@ Learn basic AWS enumeration and privilege escalation to regain access to your cl
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/7cd3d627-0e67-4933-97a8-827bf83c33dc" />
 </p>
 
-- However, when we did run the test, it said everything was locked
+- However, when we did run the function, it said everything was locked
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/a683df72-cf0a-4141-a82a-098b5fb1b9bc" />
