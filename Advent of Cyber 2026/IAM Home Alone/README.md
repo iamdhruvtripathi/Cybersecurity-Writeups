@@ -99,7 +99,7 @@ Learn basic AWS enumeration and privilege escalation to regain access to your cl
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/1e646f3c-3293-4b0e-bc06-05c4aa08a946" />
 </p>
 
-- Clicking the `Test` button, we can create a new test event named `PowerPlantUnlock`
+- Clicking the `Test` button before this, we can create a new test event named `PowerPlantUnlock`
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/7cd3d627-0e67-4933-97a8-827bf83c33dc" />
