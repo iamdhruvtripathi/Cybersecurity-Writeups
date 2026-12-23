@@ -36,3 +36,11 @@ Learn basic AWS enumeration and privilege escalation to regain access to your cl
 "Of course he did. But..." says McSkidy, tapping her chin. "...I think I have an old temp account somewhere. Maybe that could help."
 
 ## Solution
+
+- We can see below how many IAM users exist
+
+<p align="center">
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/b2eba8d7-d603-47f4-868f-7bd4334e2e16" />
+</p>
+
+- Answer: `6`
