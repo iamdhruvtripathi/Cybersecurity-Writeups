@@ -78,7 +78,7 @@ This is it! The final showdown! With you gaining full access to the power grid, 
 - We can use `exiftool` to read PDF metadata and find details such as the author, creation date, modification date, and software used to create the document
   
 <p align="center">
-<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/6c1f437a-c12a-4508-819a-d968a79f252d" />
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/57e36d65-9652-4130-97c6-b3ae9e38910f" />
 </p>
 
 - When an LLMs produces an answer that sounds correct but is actually wrong or made up, it's called a hallucination. This is why it's important to fact check AI-generated information instead of blindly trusting it
