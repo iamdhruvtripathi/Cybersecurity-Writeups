@@ -84,7 +84,7 @@ This is it! The final showdown! With you gaining full access to the power grid, 
 - When an LLMs produces an answer that sounds correct but is actually wrong or made up, it's called a hallucination. This is why it's important to fact check AI-generated information instead of blindly trusting it
   
 <p align="center">
-<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/1bbeeba9-37d5-4ed5-a835-27a68224e4ee" />
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/fd11d039-b1d8-43d3-84bb-1faff40ebac4" />
 </p>
 
 - We successfully locked the first escape route, the phishing pier and only three more to go
