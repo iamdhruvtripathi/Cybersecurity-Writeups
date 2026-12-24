@@ -72,7 +72,7 @@ This is it! The final showdown! With you gaining full access to the power grid, 
 - OSINT stands for Open Source Intelligence. It means gathering information from publicly available sources, such as websites, social media, news articles, and public records
   
 <p align="center">
-<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/afe65df8-0c53-4263-a9cc-b221f0f4fb54" />
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/c7ba1e30-c395-4de6-bb7d-96d9ab6c13bd" />
 </p>
 
 - We can use `exiftool` to read PDF metadata and find details such as the author, creation date, modification date, and software used to create the document
