@@ -225,7 +225,7 @@ This is it! The final showdown! With you gaining full access to the power grid, 
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/4ba0dae9-37dc-4de8-bfaa-0d34a748ac62" />
 </p>
 
-- We successfully got the flag. This marks the end of Advent of Cyber 2026. It’s been a great learning experience, covering different cybersecurity topics, exploring new tools, and putting our skills to the test. Thanks for following along, and see you in the next year! :D
+- We successfully got the flag. This marks the end of Advent of Cyber 2026. It’s been a great learning experience, covering different cybersecurity topics, exploring new tools, and putting our skills to the test. Thanks for following along, and see you next year! :D
 
 <p align="center">
 <img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/4f30c4ac-a106-480f-9015-938891b7dc8f" />
