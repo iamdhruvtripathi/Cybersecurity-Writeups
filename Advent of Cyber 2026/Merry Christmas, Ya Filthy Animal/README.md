@@ -48,7 +48,7 @@ This is it! The final showdown! With you gaining full access to the power grid, 
 - The best way to check where a link actually leads is to hover your mouse over it. This lets you preview the actual URL before clicking, helping you spot suspicious or fake links that might lead to phishing websites
       
 <p align="center">
-<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/ab805358-dbc8-4b86-b53e-9cc61ba0a732" />
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/283df5aa-6e9b-4ab3-8df7-d8161172aa40" />
 </p>
 
 - When using a password manager, the most important password is your master password. It protects access to all your other saved passwords, so it's important to make it strong and never share it
