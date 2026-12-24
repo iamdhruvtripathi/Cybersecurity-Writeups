@@ -42,7 +42,7 @@ This is it! The final showdown! With you gaining full access to the power grid, 
 - Our first question is here, and the correct answer is `A`. Phishing is a type of social engineering because it tricks people into sharing sensitive information or clicking malicious links by pretending to be someone they trust
   
 <p align="center">
-<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/a6a143bf-cdbc-4e57-bd33-c8fc32f45f06" />
+<img width="90%" height="90%" alt="image" src="https://github.com/user-attachments/assets/d8cf9718-77f8-4538-8987-911f9d80cd38" />
 </p>
 
 - The best way to check where a link actually leads is to hover your mouse over it. This lets you preview the actual URL before clicking, helping you spot suspicious or fake links that might lead to phishing websites
