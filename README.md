@@ -102,6 +102,7 @@ This repository collects all of my public TryHackMe writeups: guided walkthrough
 | | [Linux Threat Detection 2](Linux%20Security%20Monitoring/Linux%20Threat%20Detection%202/README.md) | 📘 |
 | | [Linux Threat Detection 3](Linux%20Security%20Monitoring/Linux%20Threat%20Detection%203/README.md) | 📘 |
 | 🦠 **[Malware Concepts for SOC](./Malware%20Concepts%20for%20SOC)** | [Living Off the Land Attacks](./Malware%20Concepts%20for%20SOC/Living%20Off%20the%20Land%20Attacks/README.md) | 📘 |
+| | [Shadow Truce](Malware%20Concepts%20for%20SOC/Shadow%20Truce/README.md) | 🚩 |
 
 ---
 
