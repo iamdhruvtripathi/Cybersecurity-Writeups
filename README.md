@@ -216,7 +216,7 @@ Everyone in Wareville got the same email: a fully paid December off. They all to
 | Day 21 | [Top of the Stairs](Advent%20of%20Cyber%202026/Top%20of%20the%20Stairs/README.md) | ✅ |
 | Day 22 | [Booby-Trapped Invite](Advent%20of%20Cyber%202026/Booby-Trapped%20Invite/README.md) | ✅ |
 | Day 23 | [IAM Home Alone](Advent%20of%20Cyber%202026/IAM%20Home%20Alone/README.md) | ✅ |
-| Day 24 | [🎄 Merry Christmas, Ya Filthy Animal](Advent%20of%20Cyber%202026/Merry%20Christmas%2C%20Ya%20Filthy%20Animal/README.md) | ✅ |
+| Day 24 | [Merry Christmas, Ya Filthy Animal](Advent%20of%20Cyber%202026/Merry%20Christmas%2C%20Ya%20Filthy%20Animal/README.md) | ✅ |
 
 ---
 
