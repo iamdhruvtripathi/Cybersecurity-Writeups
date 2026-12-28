@@ -195,8 +195,28 @@ Everyone in Wareville got the same email: a fully paid December off. They all to
 | Pre-event | [Snow Trail](./Advent%20of%20Cyber%202026/Snow%20Trail/README.md) | ✅ |
 | Day 1 | [Who's Home?](./Advent%20of%20Cyber%202026/Who's%20Home%3F/README.md) | ✅ |
 | Day 2 | [Key Under the Mat](Advent%20of%20Cyber%202026/Key%20Under%20the%20Mat/README.md) | ✅ |
-
-*Room names and challenge details will be added as they become available.*
+| Day 3 | [Gone Phishing](Advent%20of%20Cyber%202026/Gone%20Phishing/README.md) | ✅ |
+| Day 4 | [/home Alone](Advent%20of%20Cyber%202026/Home%20Alone/README.md) | ✅ |
+| Day 5 | [Open House](Advent%20of%20Cyber%202026/Open%20House/README.md) | ✅ |
+| Day 6 | [hLLM Alone](Advent%20of%20Cyber%202026/hLLM%20Alone/README.md) | ✅ |
+| Day 7 | [Home (Page) Alone](Advent%20of%20Cyber%202026/Home%20(Page)%20Alone/README.md) | ✅ |
+| Day 8 | [Behind Every Door](Advent%20of%20Cyber%202026/Behind%20Every%20Door/README.md) | ✅ |
+| Day 9 | [Next Door Neighbour](Advent%20of%20Cyber%202026/Next%20Door%20Neighbour/README.md) | ✅ |
+| Day 10 | [Let Myself In](Advent%20of%20Cyber%202026/Let%20Myself%20In/README.md) | ✅ |
+| Day 11 | [Say the Magic Words](Advent%20of%20Cyber%202026/Say%20the%20Magic%20Words/README.md) | ✅ |
+| Day 12 | [Last Cookie Standing](Advent%20of%20Cyber%202026/Last%20Cookie%20Standing/README.md) | ✅ |
+| Day 13 | [Neighborhood Watch](Advent%20of%20Cyber%202026/Neighbourhood%20Watch/README.md) | ✅ |
+| Day 14 | [The Pickpocket](Advent%20of%20Cyber%202026/The%20Pickpocket/README.md) | ✅ |
+| Day 15 | [Who Turned Out the Lights?](Advent%20of%20Cyber%202026/Who%20Turned%20Out%20the%20Lights%3F/README.md) | ✅ |
+| Day 16 | [Footprints in the Snow](Advent%20of%20Cyber%202026/Footprints%20in%20the%20Snow/README.md) | ✅ |
+| Day 17 | [Unwrap the Evidence](Advent%20of%20Cyber%202026/Unwrap%20the%20Evidence/README.md) | ✅ |
+| Day 18 | [Homemade](Advent%20of%20Cyber%202026/Homemade/README.md) | ✅ |
+| Day 19 | [Battle Plan](Advent%20of%20Cyber%202026/Battle%20Plan/README.md) | ✅ |
+| Day 20 | [Casing the Joint](Advent%20of%20Cyber%202026/Casing%20the%20Joint/README.md) | ✅ |
+| Day 21 | [Top of the Stairs](Advent%20of%20Cyber%202026/Top%20of%20the%20Stairs/README.md) | ✅ |
+| Day 22 | [Booby-Trapped Invite](Advent%20of%20Cyber%202026/Booby-Trapped%20Invite/README.md) | ✅ |
+| Day 23 | [IAM Home Alone](Advent%20of%20Cyber%202026/IAM%20Home%20Alone/README.md) | ✅ |
+| Day 24 | [🎄 Merry Christmas, Ya Filthy Animal](Advent%20of%20Cyber%202026/Merry%20Christmas%2C%20Ya%20Filthy%20Animal/README.md) | ✅ |
 
 ---
 
