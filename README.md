@@ -103,6 +103,7 @@ This repository collects all of my public TryHackMe writeups: guided walkthrough
 | | [Linux Threat Detection 3](Linux%20Security%20Monitoring/Linux%20Threat%20Detection%203/README.md) | 📘 |
 | 🦠 **[Malware Concepts for SOC](./Malware%20Concepts%20for%20SOC)** | [Living Off the Land Attacks](./Malware%20Concepts%20for%20SOC/Living%20Off%20the%20Land%20Attacks/README.md) | 📘 |
 | | [Shadow Trace](Malware%20Concepts%20for%20SOC/Shadow%20Trace/README.md) | 🚩 |
+| 🔍 **[Threat Analysis Tools](./Threat%20Analysis%20Tools)** | [File and Hash Threat Intel](./Threat%20Analysis%20Tools/File%20and%20Hash%20Threat%20Intel/README.md) | 📘 |
 
 ---
 
